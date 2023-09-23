@@ -49,7 +49,7 @@ I am a university student, and this is a side project, so I probably won't progr
 |Codec|Yes|
 |Bitrate|Yes|
 |Mixdown|Yes|
-|Name|Yes! This is *the reason* why this entire project exists.|
+|Name|Yes! This is the reason why this entire project exists.|
 |Samplerate|No|
 |Gain|No|
 |DRC|No|
