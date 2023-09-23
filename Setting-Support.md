@@ -3,14 +3,14 @@ I am a university student, and this is a side project, so I probably won't progr
 # Dimensions Tab
 |Setting|Parsed|
 | - | - |
-|Horizontal flipping|No|
-|Rotation|No|
-|Cropping|No|
-|Resolution limit|No|
+|Horizontal flipping|Yes|
+|Rotation|Yes|
+|Cropping|Yes|
+|Resolution limit|Yes|
 |Optimal size|No|
 |Allow upscaling|No|
 |Scaled size|No|
-|Anamorphic|No|
+|Anamorphic|Limited: only auto or off|
 |Pixel aspect|No|
 |Border fill|No|
 |Border color|No|
@@ -18,13 +18,13 @@ I am a university student, and this is a side project, so I probably won't progr
 # Filters Tab
 |Setting|Parsed|
 | - | - |
-|Comb detect|No|
-|Decomb|No|
+|Comb detect|Yes|
+|Decomb|Yes|
 |Deinterlace|No|
 |Chroma smoothing|No|
 |Sharpen|No|
 |Deblock|No|
-|Denoise|No|
+|Denoise|Fully|
 |Grayscale|No|
 |Colorspace|No|
 
@@ -45,6 +45,11 @@ I am a university student, and this is a side project, so I probably won't progr
 # Audio Tab
 |Setting|Parsed|
 | - | - |
+|Track|Yes|
+|Codec|Yes|
+|Bitrate|Yes|
+|Mixdown|Yes|
+|Name|Yes|   <-- this is *the reason* why this entire project exists
 |Samplerate|No|
 |Gain|No|
 |DRC|No|
